@@ -1,0 +1,33 @@
+{
+  "yearMonth": "2027-02",
+  "version": "1.0.0",
+  "days": {
+    "2027-02-18": {
+      "date": "2027-02-18",
+      "quote": {
+        "text": "Komşusu açken tok yatan kimse (olgun) mümin değildir.",
+        "source": "Buhârî, el-Edebü’l-Müfred, No: 112"
+      },
+      "kissa": {
+        "text": "Osmanlı’da hayırseverler Ramazan ayında mahalle esnafının “Zimem Defteri”nden rastgele sayfalar satın alıp borçları sildirir; ne veren alanı ne de alan vereni bilirdi.",
+        "source": "TDV İslâm Ansiklopedisi, \"Zimem Defteri\" Maddesi"
+      },
+      "literature": {
+        "text": "İki minare arasına kandillerle yazı dizme sanatı olan mahya, İstanbul’da ilk kez 17. yüzyılda Sultanahmet Camii’nde kurulmuştur.",
+        "source": "TDV İslâm Ansiklopedisi, \"Mahya\" Maddesi"
+      },
+      "history": [
+        {
+          "year": 1451,
+          "text": "II. Mehmed (Fatih Sultan Mehmed) ikinci kez Osmanlı tahtına çıktı.",
+          "source": "Halil İnalcık, TDV İslâm Ansiklopedisi \"Mehmed II\""
+        },
+        {
+          "year": 1952,
+          "text": "TBMM, Türkiye’nin Kuzey Atlantik Antlaşması Örgütü’ne (NATO) katılmasını onayladı.",
+          "source": "TBMM Tutanak Dergisi, 18.02.1952"
+        }
+      ]
+    }
+  }
+}

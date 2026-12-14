@@ -1,0 +1,33 @@
+{
+  "yearMonth": "2026-12",
+  "version": "1.0.0",
+  "days": {
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "quote": {
+        "text": "İlim ilim bilmektir, ilim kendin bilmektir.",
+        "source": "Yunus Emre, Divan (Kamu Malı)"
+      },
+      "kissa": {
+        "text": "Mesnevî’de anlatıldığı üzere; “yarın yaparım” diyerek günü erteleyen yolcu, elindeki bugünün kıymetini kaçırır. İbret, geçmişin muhasebesiyle bugünü mamur etmektir.",
+        "source": "Mevlânâ Celâleddîn-i Rûmî, Mesnevî, I. Defter (Özet)"
+      },
+      "literature": {
+        "text": "Şemseddin Sami’nin 1901’de tamamladığı Kâmûs-ı Türkî, Türkçenin söz varlığını modern sözlükçülük ilkeleriyle kayıt altına alan temel eserlerimizdendir.",
+        "source": "TDV İslâm Ansiklopedisi, \"Kâmûs-ı Türkî\" Maddesi"
+      },
+      "history": [
+        {
+          "year": 1911,
+          "text": "Norveçli kâşif Roald Amundsen ve ekibi Güney Kutbu’na ulaşan ilk insanlar oldu.",
+          "source": "Encyclopaedia Britannica"
+        },
+        {
+          "year": 1995,
+          "text": "Bosna Savaşı’nı sona erdiren Dayton Antlaşması Paris’te imzalandı.",
+          "source": "Birleşmiş Milletler Arşivi"
+        }
+      ]
+    }
+  }
+}

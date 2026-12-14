@@ -1,0 +1,33 @@
+{
+  "yearMonth": "2027-10",
+  "version": "1.0.0",
+  "days": {
+    "2027-10-29": {
+      "date": "2027-10-29",
+      "quote": {
+        "text": "Türkiye Cumhuriyeti mesut, muvaffak ve muzaffer olacaktır.",
+        "source": "M. Kemal Atatürk, TBMM Zabıt Ceridesi, 29.10.1923, Devre II, C. 3"
+      },
+      "kissa": {
+        "text": "28 Ekim 1923 akşamı Çankaya’da yapılan toplantıda “Efendiler, yarın Cumhuriyeti ilan edeceğiz” sözüyle anayasa değişikliği hazırlığı tamamlanmıştır.",
+        "source": "Mustafa Kemal Atatürk, Nutuk (1927)"
+      },
+      "literature": {
+        "text": "Cumhuriyetin ilk yıllarında basılan cep ve duvar takvimleri, yeni harflerin ve okuma alışkanlığının Anadolu’da yerleşmesine katkı sağlamıştır.",
+        "source": "Milli Kütüphane Süreli Yayınlar Koleksiyonu"
+      },
+      "history": [
+        {
+          "year": 1923,
+          "text": "TBMM’de Cumhuriyet ilan edildi; Mustafa Kemal Paşa ilk Cumhurbaşkanı seçildi.",
+          "source": "TBMM Zabıt Ceridesi, 29.10.1923"
+        },
+        {
+          "year": 1961,
+          "text": "Eskişehir’de üretilen yerli otomobil “Devrim”, Ankara’da tören geçişine katıldı.",
+          "source": "TÜLOMSAŞ Kurumsal Tarihçesi"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": "2026.12.3",
+  "defaultCardboard": {
+    "tag": "ORTIM.DEV",
+    "title": "GELENEKSEL TAKVİM",
+    "subtitle": "Kültür, Edebiyat ve Vakit Rehberi",
+    "linkUrl": "https://ortim.dev"
+  },
+  "campaigns": [
+    {
+      "id": "ornek-bolgesel-ankara",
+      "tag": "ÖRNEK FİRMA",
+      "title": "GELENEKSEL TAKVİM",
+      "subtitle": "Ankara'ya özel bölgesel sponsor örneği",
+      "startDate": "2026-01-01",
+      "endDate": "2026-01-31",
+      "targeting": {
+        "provincePlates": [
+          6
+        ]
+      },
+      "paperColors": {
+        "bgHex": "#5B2A86",
+        "fgHex": "#FFFFFF"
+      },
+      "darkColors": {
+        "bgHex": "#4A2270",
+        "fgHex": "#FFFFFF"
+      },
+      "linkUrl": "https://example.com/ankara"
+    }
+  ]
+}
