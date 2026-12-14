@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 2,
+  "yearMonth": "2027-01",
+  "version": "0.1.0",
+  "days": {
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "quote": {
+        "text": "Ak akçe kara gün içindir.",
+        "author": "Atasözü",
+        "source": "TDK Atasözleri ve Deyimler Sözlüğü"
+      },
+      "items": [
+        {
+          "category": "gunun-anlami",
+          "title": "Yılbaşı",
+          "text": "Miladî takvime göre yeni yılın ilk günü. Türkiye'de 1 Ocak genel tatildir.",
+          "source": "2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun"
+        },
+        {
+          "category": "tarih",
+          "scope": "turkiye",
+          "year": 1926,
+          "text": "Uluslararası saat ve Miladî takvim Türkiye'de yürürlüğe girdi; resmî işlerde Hicrî ve Rumî takvim kullanımı sona erdi.",
+          "source": "697 ve 698 sayılı kanunlar (26.12.1925), Resmî Gazete"
+        },
+        {
+          "category": "tarih",
+          "scope": "dunya",
+          "year": 1999,
+          "text": "Avro (euro), 11 Avrupa Birliği ülkesinde ortak para birimi olarak hesaplarda kullanılmaya başlandı; banknot ve madenî paralar 2002'de dolaşıma girdi.",
+          "source": "Avrupa Merkez Bankası (ECB), \"The euro\""
+        },
+        {
+          "category": "genel-kultur",
+          "title": "Rumî takvim",
+          "text": "Osmanlı'da 1840'tan itibaren malî işlerde kullanılan Rumî (Mâlî) takvim Jülyen takvimine dayanıyor ve yılı 1 Mart'ta başlatıyordu. 1917'de gün ve aylar Miladî takvime uyduruldu, yıl sayısı ise Hicret'ten başlamaya devam etti.",
+          "source": "TDV İslâm Ansiklopedisi, \"Takvim\" maddesi"
+        },
+        {
+          "category": "siir",
+          "author": "Yunus Emre",
+          "text": "Gelin tanış olalım\nİşi kolay kılalım\nSevelim sevilelim\nBu dünya kimseye kalmaz",
+          "source": "Yunus Emre Dîvânı"
+        },
+        {
+          "category": "mizah",
+          "title": "Ya tutarsa",
+          "text": "Nasreddin Hoca göl kenarına oturmuş, kaşıkla suya yoğurt mayası çalıyormuş. Görenler sormuş: \"Hocam ne yapıyorsun?\" \"Göle maya çalıyorum.\" \"Hiç göl maya tutar mı?\" Hoca kaşığı bırakmadan cevap vermiş: \"Ya tutarsa!\"",
+          "source": "Nasreddin Hoca fıkrası (anonim halk anlatısı)"
+        }
+      ]
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "quote": {
+        "text": "Sakla samanı, gelir zamanı.",
+        "author": "Atasözü",
+        "source": "TDK Atasözleri ve Deyimler Sözlüğü"
+      },
+      "items": [
+        {
+          "category": "tarih",
+          "scope": "dunya",
+          "year": 1492,
+          "text": "Gırnata (Granada) Kastilya ve Aragon krallarına teslim edildi; Endülüs'teki son Müslüman devlet olan Nasrîler sona erdi.",
+          "source": "TDV İslâm Ansiklopedisi, \"Nasrîler\" maddesi"
+        },
+        {
+          "category": "genel-kultur",
+          "title": "Elhamra",
+          "text": "Gırnata'daki Elhamra Sarayı büyük ölçüde 13. ve 14. yüzyılda Nasrîler döneminde inşa edildi. Saray, Generalife bahçeleriyle birlikte 1984'te UNESCO Dünya Mirası Listesi'ne alındı.",
+          "source": "UNESCO Dünya Mirası Merkezi, \"Alhambra, Generalife and Albayzín, Granada\""
+        },
+        {
+          "category": "din",
+          "text": "Kolaylaştırınız, zorlaştırmayınız; müjdeleyiniz, nefret ettirmeyiniz.",
+          "source": "Buhârî, İlim 11"
+        },
+        {
+          "category": "kissa",
+          "title": "Bakkal ve papağan",
+          "text": "Bir bakkalın dükkânı şenlendiren konuşkan bir papağanı varmış. Bir gün papağan kanat çırpıp yağ şişelerini devirmiş; bakkal kızıp başına vurmuş, papağanın başı kel kalmış ve günlerce konuşmamış. Derken dükkânın önünden başı tıraşlı bir derviş geçmiş. Papağan dile gelmiş: \"Sen de mi yağ döktün?\" Mevlânâ'ya göre insan da çoğu kez kendi hâlinden başkasına böyle yanlış hüküm çıkarır.",
+          "source": "Mevlânâ, Mesnevî, I. Defter (özetle anlatım)"
+        },
+        {
+          "category": "mizah",
+          "title": "Ye kürküm ye",
+          "text": "Nasreddin Hoca bir düğüne eski giysileriyle gitmiş; kimse yüzüne bakmamış. Eve dönüp kürkünü giymiş, yeniden gelmiş; bu kez baş köşeye oturtulmuş. Çorba gelince kürkünün yenini çorbaya batırıp \"Ye kürküm ye!\" demiş. Şaşıranlara açıklamış: \"İtibar bana değil, kürke!\"",
+          "source": "Nasreddin Hoca fıkrası (anonim halk anlatısı)"
+        }
+      ]
+    },
+    "2027-01-03": {
+      "date": "2027-01-03",
+      "quote": {
+        "text": "Bilmemek ayıp değil, öğrenmemek ayıptır.",
+        "author": "Atasözü",
+        "source": "TDK Atasözleri ve Deyimler Sözlüğü"
+      },
+      "items": [
+        {
+          "category": "genel-kultur",
+          "title": "Kutadgu Bilig",
+          "text": "Yusuf Has Hâcib'in 1069–1070'te yazıp Karahanlı hükümdarına sunduğu Kutadgu Bilig (\"mutluluk veren bilgi\"), Türk-İslâm edebiyatının ilk büyük eserlerindendir. Adalet, akıl, mutluluk ve kanaati dört kişinin konuşmalarıyla anlatır.",
+          "source": "TDV İslâm Ansiklopedisi, \"Kutadgu Bilig\" maddesi"
+        },
+        {
+          "category": "edebiyat",
+          "title": "Dede Korkut Kitabı",
+          "text": "Oğuz destan geleneğinin yazıya geçmiş en önemli örneği olan Dede Korkut Kitabı uzun süre iki yazmadan bilindi: on iki hikâyelik Dresden nüshası ve altı hikâyelik Vatikan nüshası.",
+          "source": "TDV İslâm Ansiklopedisi, \"Dede Korkut Kitabı\" maddesi"
+        },
+        {
+          "category": "siir",
+          "author": "Fuzûlî",
+          "text": "Aşk derdiyle hoşem el çek ilâcımdan tabîb\nKılma dermân kim helâkim zehr-i dermânındadır",
+          "source": "Fuzûlî, Türkçe Dîvân (gazel)"
+        },
+        {
+          "category": "mizah",
+          "title": "Kazan doğurdu",
+          "text": "Nasreddin Hoca komşusundan bir kazan ödünç almış, geri verirken içine küçük bir tencere koymuş: \"Kazanınız doğurdu.\" Komşu sevinmiş. Bir süre sonra Hoca kazanı yine almış ama getirmemiş: \"Kazanınız öldü.\" \"Kazan ölür mü Hocam?\" \"Doğurduğuna inandın da öldüğüne neden inanmıyorsun?\"",
+          "source": "Nasreddin Hoca fıkrası (anonim halk anlatısı)"
+        }
+      ]
+    },
+    "2027-01-04": {
+      "date": "2027-01-04",
+      "quote": {
+        "text": "Ne ekersen onu biçersin.",
+        "author": "Atasözü",
+        "source": "TDK Atasözleri ve Deyimler Sözlüğü"
+      },
+      "items": [
+        {
+          "category": "gunun-anlami",
+          "title": "Dünya Braille Günü",
+          "text": "Birleşmiş Milletler, görme engelli bireylerin okuma yazma hakkına dikkat çekmek için Louis Braille'in doğum günü olan 4 Ocak'ı 2019'dan beri Dünya Braille Günü olarak anıyor.",
+          "source": "BM Genel Kurulu kararı A/RES/73/161 (2018)"
+        },
+        {
+          "category": "tarih",
+          "scope": "dunya",
+          "year": 1809,
+          "text": "Kabartma noktalarla okuma yazma sistemini geliştiren Louis Braille, Fransa'nın Coupvray kasabasında doğdu.",
+          "source": "Encyclopaedia Britannica, \"Louis Braille\""
+        },
+        {
+          "category": "tarih",
+          "scope": "dunya",
+          "year": 1643,
+          "text": "Isaac Newton İngiltere'de doğdu. O dönem İngiltere'de geçerli Jülyen takvimine göre doğum tarihi 25 Aralık 1642'dir.",
+          "source": "Encyclopaedia Britannica, \"Isaac Newton\""
+        },
+        {
+          "category": "genel-kultur",
+          "title": "Altı nokta",
+          "text": "Braille alfabesinde her harf, iki sütun hâlinde dizilmiş altı noktalık bir hücreyle yazılır. Noktaların kabarık olup olmamasıyla 64 farklı dizilim elde edilir.",
+          "source": "Encyclopaedia Britannica, \"Braille\""
+        },
+        {
+          "category": "din",
+          "text": "Şüphesiz güçlükle beraber bir kolaylık vardır. Evet, güçlükle beraber bir kolaylık vardır.",
+          "source": "Kur'ân-ı Kerîm, İnşirâh 94/5-6 (meal)"
+        }
+      ]
+    },
+    "2027-01-05": {
+      "date": "2027-01-05",
+      "quote": {
+        "text": "Ağaç yaşken eğilir.",
+        "author": "Atasözü",
+        "source": "TDK Atasözleri ve Deyimler Sözlüğü"
+      },
+      "items": [
+        {
+          "category": "siir",
+          "author": "Mehmet Âkif Ersoy",
+          "text": "Ey şehîd oğlu şehîd, isteme benden makber,\nSana âgûşunu açmış duruyor Peygamber.",
+          "source": "Mehmet Âkif Ersoy, Safahat, \"Çanakkale Şehitlerine\""
+        },
+        {
+          "category": "kissa",
+          "title": "Dört kişi ve üzüm",
+          "text": "Bir Acem, bir Arap, bir Türk ve bir Rum'a bir dirhem verilir. Acem \"engür\", Arap \"ineb\", Türk \"üzüm\", Rum \"istafil\" alalım der ve kavgaya tutuşurlar. Oysa dördü de aynı şeyi istemektedir. Mevlânâ'ya göre aralarında birçok dil bilen biri olsaydı onları barıştırırdı.",
+          "source": "Mevlânâ, Mesnevî, II. Defter (özetle anlatım)"
+        },
+        {
+          "category": "mizah",
+          "title": "Damdan düşen",
+          "text": "Nasreddin Hoca damdan düşmüş. Toplanan komşuların her biri bir akıl vermiş, ilaç saymış. Hoca inleyerek sormuş: \"İçinizde hiç damdan düşen var mı? Varsa o gelsin; benim hâlimi ancak damdan düşen bilir.\"",
+          "source": "Nasreddin Hoca fıkrası (anonim halk anlatısı)"
+        }
+      ]
+    },
+    "2027-01-06": {
+      "date": "2027-01-06",
+      "quote": {
+        "text": "Bir elin nesi var, iki elin sesi var.",
+        "author": "Atasözü",
+        "source": "TDK Atasözleri ve Deyimler Sözlüğü"
+      },
+      "items": [
+        {
+          "category": "genel-kultur",
+          "title": "Ocak'ın adı",
+          "text": "1945'e kadar resmî dilde Ocak'a \"Kânunusani\" deniyordu. 4696 sayılı kanunla Teşrinievvel, Teşrinisani, Kânunuevvel ve Kânunusani adları Ekim, Kasım, Aralık ve Ocak olarak değiştirildi.",
+          "source": "4696 sayılı Bazı Ay Adlarının Değiştirilmesi Hakkında Kanun (1945)"
+        },
+        {
+          "category": "din",
+          "text": "Müslüman, dilinden ve elinden Müslümanların emin olduğu kimsedir.",
+          "source": "Buhârî, Îmân 4"
+        },
+        {
+          "category": "siir",
+          "author": "Orhan Veli Kanık",
+          "text": "İstanbul'u dinliyorum, gözlerim kapalı;\nÖnce hafiften bir rüzgâr esiyor;",
+          "source": "Orhan Veli Kanık, \"İstanbul'u Dinliyorum\", Vazgeçemediğim (1945)"
+        },
+        {
+          "category": "mizah",
+          "title": "Parayı veren düdüğü çalar",
+          "text": "Nasreddin Hoca pazara giderken mahallenin çocukları ondan düdük ısmarlamış, ama içlerinden yalnız biri para vermiş. Hoca dönüşte tek bir düdük getirip parayı verene uzatmış. Ötekiler itiraz edince gülümsemiş: \"Parayı veren düdüğü çalar.\"",
+          "source": "Nasreddin Hoca fıkrası (anonim halk anlatısı)"
+        }
+      ]
+    },
+    "2027-01-07": {
+      "date": "2027-01-07",
+      "quote": {
+        "text": "Bildiğini bildiğini, bilmediğini bilmediğini kabul etmek; işte bilgi budur.",
+        "author": "Konfüçyüs",
+        "work": "Konuşmalar (Lunyu), II. bölüm, 17",
+        "source": "Konfüçyüs, Konuşmalar (Lunyu)"
+      },
+      "items": [
+        {
+          "category": "tarih",
+          "scope": "dunya",
+          "year": 1610,
+          "text": "Galileo Galilei kendi yaptığı dürbünle Jüpiter'in yanında üç küçük \"yıldız\" gördü. Sonraki gecelerde bunların gezegenin çevresinde dönen uydular olduğunu anladı.",
+          "source": "Galileo Galilei, Sidereus Nuncius (1610)"
+        },
+        {
+          "category": "genel-kultur",
+          "title": "Galilei uyduları",
+          "text": "Galileo'nun keşfettiği dört büyük uydu bugün İo, Europa, Ganymede ve Kallisto adlarıyla bilinir. Ganymede, Güneş Sistemi'nin en büyük uydusudur; Merkür gezegeninden bile büyüktür.",
+          "source": "NASA, \"Jupiter Moons\""
+        },
+        {
+          "category": "siir",
+          "author": "Yunus Emre",
+          "text": "Bir ben vardır bende benden içeru",
+          "source": "Yunus Emre Dîvânı"
+        },
+        {
+          "category": "mizah",
+          "title": "Eşeğe ters binmek",
+          "text": "Nasreddin Hoca öğrencileriyle yola çıkarken eşeğine ters binmiş. Sebebini soranlara şöyle demiş: \"Önünüzden gitsem size sırtımı dönmüş olurum, arkanızdan gelsem siz bana sırtınızı dönersiniz. Böylesi hepimize uygun.\"",
+          "source": "Nasreddin Hoca fıkrası (anonim halk anlatısı)"
+        }
+      ]
+    }
+  }
+}

@@ -1,31 +1,40 @@
 {
+  "schemaVersion": 2,
   "yearMonth": "2027-02",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "days": {
     "2027-02-18": {
       "date": "2027-02-18",
       "quote": {
-        "text": "Komşusu açken tok yatan kimse (olgun) mümin değildir.",
-        "source": "Buhârî, el-Edebü’l-Müfred, No: 112"
+        "text": "Komşu komşunun külüne muhtaçtır.",
+        "author": "Atasözü",
+        "source": "TDK Atasözleri ve Deyimler Sözlüğü"
       },
-      "kissa": {
-        "text": "Osmanlı’da hayırseverler Ramazan ayında mahalle esnafının “Zimem Defteri”nden rastgele sayfalar satın alıp borçları sildirir; ne veren alanı ne de alan vereni bilirdi.",
-        "source": "TDV İslâm Ansiklopedisi, \"Zimem Defteri\" Maddesi"
-      },
-      "literature": {
-        "text": "İki minare arasına kandillerle yazı dizme sanatı olan mahya, İstanbul’da ilk kez 17. yüzyılda Sultanahmet Camii’nde kurulmuştur.",
-        "source": "TDV İslâm Ansiklopedisi, \"Mahya\" Maddesi"
-      },
-      "history": [
+      "items": [
         {
+          "category": "tarih",
+          "scope": "turkiye",
           "year": 1451,
-          "text": "II. Mehmed (Fatih Sultan Mehmed) ikinci kez Osmanlı tahtına çıktı.",
-          "source": "Halil İnalcık, TDV İslâm Ansiklopedisi \"Mehmed II\""
+          "text": "II. Mehmed (Fatih Sultan Mehmed), babası II. Murad'ın ölümü üzerine ikinci kez Osmanlı tahtına çıktı.",
+          "source": "TDV İslâm Ansiklopedisi, \"Mehmed II\" maddesi (Halil İnalcık)"
         },
         {
+          "category": "tarih",
+          "scope": "turkiye",
           "year": 1952,
-          "text": "TBMM, Türkiye’nin Kuzey Atlantik Antlaşması Örgütü’ne (NATO) katılmasını onayladı.",
-          "source": "TBMM Tutanak Dergisi, 18.02.1952"
+          "text": "Türkiye, Yunanistan ile birlikte Kuzey Atlantik Antlaşması Örgütü'ne (NATO) resmen üye oldu.",
+          "source": "NATO, \"Member countries\""
+        },
+        {
+          "category": "din",
+          "text": "Komşusu açken tok yatan kimse (olgun) mümin değildir.",
+          "source": "Buhârî, el-Edebü'l-Müfred, No: 112"
+        },
+        {
+          "category": "genel-kultur",
+          "title": "Mahya",
+          "text": "İki minare arasına gerilen iplere kandillerle yazı ya da şekil dizme sanatı olan mahyanın İstanbul'da ilk kez Sultanahmet Camii'nde, I. Ahmed döneminde kurulduğu kabul edilir.",
+          "source": "TDV İslâm Ansiklopedisi, \"Mahya\" maddesi"
         }
       ]
     }

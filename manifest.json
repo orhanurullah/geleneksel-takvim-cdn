@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T15:00:00Z",
+  "updatedAt": "2026-12-14T19:00:00Z",
   "calendarYears": [
     2026,
     2027
   ],
   "contentMonths": [
     "2026-12",
+    "2027-01",
     "2027-02",
     "2027-10"
   ],

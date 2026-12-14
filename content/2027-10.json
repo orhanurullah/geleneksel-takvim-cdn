@@ -1,31 +1,42 @@
 {
+  "schemaVersion": 2,
   "yearMonth": "2027-10",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "days": {
     "2027-10-29": {
       "date": "2027-10-29",
       "quote": {
         "text": "Türkiye Cumhuriyeti mesut, muvaffak ve muzaffer olacaktır.",
-        "source": "M. Kemal Atatürk, TBMM Zabıt Ceridesi, 29.10.1923, Devre II, C. 3"
+        "author": "Mustafa Kemal Atatürk",
+        "work": "TBMM Zabıt Ceridesi, 29.10.1923, Devre II, C. 3",
+        "source": "TBMM Zabıt Ceridesi"
       },
-      "kissa": {
-        "text": "28 Ekim 1923 akşamı Çankaya’da yapılan toplantıda “Efendiler, yarın Cumhuriyeti ilan edeceğiz” sözüyle anayasa değişikliği hazırlığı tamamlanmıştır.",
-        "source": "Mustafa Kemal Atatürk, Nutuk (1927)"
-      },
-      "literature": {
-        "text": "Cumhuriyetin ilk yıllarında basılan cep ve duvar takvimleri, yeni harflerin ve okuma alışkanlığının Anadolu’da yerleşmesine katkı sağlamıştır.",
-        "source": "Milli Kütüphane Süreli Yayınlar Koleksiyonu"
-      },
-      "history": [
+      "items": [
         {
+          "category": "gunun-anlami",
+          "title": "Cumhuriyet Bayramı",
+          "text": "29 Ekim, Cumhuriyet'in ilanının yıldönümüdür ve ulusal bayram olarak kutlanır.",
+          "source": "2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun"
+        },
+        {
+          "category": "tarih",
+          "scope": "turkiye",
           "year": 1923,
-          "text": "TBMM’de Cumhuriyet ilan edildi; Mustafa Kemal Paşa ilk Cumhurbaşkanı seçildi.",
+          "text": "TBMM'de Cumhuriyet ilan edildi; Mustafa Kemal Paşa ilk Cumhurbaşkanı seçildi.",
           "source": "TBMM Zabıt Ceridesi, 29.10.1923"
         },
         {
+          "category": "tarih",
+          "scope": "turkiye",
           "year": 1961,
-          "text": "Eskişehir’de üretilen yerli otomobil “Devrim”, Ankara’da tören geçişine katıldı.",
-          "source": "TÜLOMSAŞ Kurumsal Tarihçesi"
+          "text": "Eskişehir'de üretilen ilk yerli otomobil \"Devrim\", Ankara'daki Cumhuriyet Bayramı törenine getirildi.",
+          "source": "TÜLOMSAŞ kurumsal tarihçesi"
+        },
+        {
+          "category": "genel-kultur",
+          "title": "\"Yarın Cumhuriyet'i ilan edeceğiz\"",
+          "text": "Mustafa Kemal Paşa, 28 Ekim 1923 akşamı Çankaya'daki yemekte yakın çalışma arkadaşlarına ertesi gün Cumhuriyet'in ilan edileceğini bildirdi; anayasa değişikliğinin taslağı o gece hazırlandı.",
+          "source": "Mustafa Kemal Atatürk, Nutuk (1927)"
         }
       ]
     }
