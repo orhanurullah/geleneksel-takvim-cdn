@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "yearMonth": "2027-01",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "days": {
     "2027-01-01": {
       "date": "2027-01-01",
@@ -100,6 +100,17 @@
       },
       "items": [
         {
+          "category": "tarih",
+          "scope": "turkiye",
+          "year": 1922,
+          "iller": [
+            33
+          ],
+          "title": "Mersin'in kurtuluşu",
+          "text": "Ankara Antlaşması (20 Ekim 1921) uyarınca Fransız birliklerinin çekilmesiyle Mersin 3 Ocak 1922'de Türk idaresine geçti. Gün, kentte her yıl kurtuluş günü olarak kutlanır.",
+          "source": "TDV İslâm Ansiklopedisi, \"Mersin\" maddesi"
+        },
+        {
           "category": "genel-kultur",
           "title": "Kutadgu Bilig",
           "text": "Yusuf Has Hâcib'in 1069–1070'te yazıp Karahanlı hükümdarına sunduğu Kutadgu Bilig (\"mutluluk veren bilgi\"), Türk-İslâm edebiyatının ilk büyük eserlerindendir. Adalet, akıl, mutluluk ve kanaati dört kişinin konuşmalarıyla anlatır.",
@@ -175,6 +186,17 @@
       },
       "items": [
         {
+          "category": "tarih",
+          "scope": "turkiye",
+          "year": 1922,
+          "iller": [
+            1
+          ],
+          "title": "Adana'nın kurtuluşu",
+          "text": "Ankara Antlaşması uyarınca Fransız işgal kuvvetleri Adana'dan çekildi; kent 5 Ocak 1922'de Türk idaresine geçti. Her yıl kurtuluş günü olarak kutlanır.",
+          "source": "TDV İslâm Ansiklopedisi, \"Adana\" maddesi"
+        },
+        {
           "category": "siir",
           "author": "Mehmet Âkif Ersoy",
           "text": "Ey şehîd oğlu şehîd, isteme benden makber,\nSana âgûşunu açmış duruyor Peygamber.",
@@ -236,6 +258,17 @@
         "source": "Konfüçyüs, Konuşmalar (Lunyu)"
       },
       "items": [
+        {
+          "category": "tarih",
+          "scope": "turkiye",
+          "year": 1922,
+          "iller": [
+            80
+          ],
+          "title": "Osmaniye'nin kurtuluşu",
+          "text": "Fransız birliklerinin Ankara Antlaşması uyarınca bölgeden çekilmesiyle Osmaniye 7 Ocak 1922'de Türk idaresine geçti. Gün, kentte kurtuluş günü olarak kutlanır.",
+          "source": "TDV İslâm Ansiklopedisi, \"Osmaniye\" maddesi"
+        },
         {
           "category": "tarih",
           "scope": "dunya",
