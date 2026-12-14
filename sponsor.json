@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.3",
+  "version": "2026.12.4",
   "defaultCardboard": {
     "tag": "ORTIM.DEV",
     "title": "GELENEKSEL TAKVİM",
@@ -10,7 +10,6 @@
     {
       "id": "ornek-bolgesel-ankara",
       "tag": "ÖRNEK FİRMA",
-      "title": "GELENEKSEL TAKVİM",
       "subtitle": "Ankara'ya özel bölgesel sponsor örneği",
       "startDate": "2026-01-01",
       "endDate": "2026-01-31",
