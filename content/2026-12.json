@@ -39,6 +39,28 @@
           "source": "Mevlânâ, Mesnevî, III. Defter (özetle anlatım)"
         }
       ]
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "quote": {
+        "text": "Halk İçinde Muteber Bir Nesne Yok Devlet Gibi Olmaya Devlet Cihanda Bir Nefes Sıhhat Gibi",
+        "author": "Anonim",
+        "work": "Kanunname",
+        "source": "Tarih"
+      },
+      "items": [
+        {
+          "category": "siir",
+          "title": "Bayrak Şiiri",
+          "scope": "turkiye",
+          "year": 1955,
+          "text": "Ey mavi göklerin kızıl ve beyaz süsü\nKız kardeşimin gelinliği şehidimin son örtüsü\nIşık ışık, dalga dalga bayrağım!\nSenin destanını okudum, senin destanını yazacağım\n...",
+          "source": "Edebiyat",
+          "author": "Ahmed Yesevî"
+        }
+      ],
+      "reviewedBy": "Orhan",
+      "reviewedAt": "2026-12-15"
     }
   }
 }
