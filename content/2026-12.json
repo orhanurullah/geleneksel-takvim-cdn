@@ -57,10 +57,18 @@
           "text": "Ey mavi göklerin kızıl ve beyaz süsü\nKız kardeşimin gelinliği şehidimin son örtüsü\nIşık ışık, dalga dalga bayrağım!\nSenin destanını okudum, senin destanını yazacağım\n...",
           "source": "Edebiyat",
           "author": "Ahmed Yesevî"
+        },
+        {
+          "category": "tarih",
+          "title": "Girit Meselesi",
+          "scope": "turkiye",
+          "year": 1669,
+          "text": "Girit Adası tam 24 yıl kuşatma altında kaldı. Kaç sultan, kaç veziriazam, kaç saldırı yapıldı ama koca Osmanlı Devleti bir adayı 24 sene ele geçiremedi.",
+          "source": "Tarih"
         }
       ],
       "reviewedBy": "Orhan",
-      "reviewedAt": "2026-12-15"
+      "reviewedAt": "2026-12-16"
     }
   }
 }
