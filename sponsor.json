@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.4",
+  "version": "2026.12.5",
   "defaultCardboard": {
     "tag": "ORTIM.DEV",
     "title": "GELENEKSEL TAKVİM",
@@ -27,6 +27,28 @@
         "fgHex": "#FFFFFF"
       },
       "linkUrl": "https://example.com/ankara"
+    },
+    {
+      "id": "artun-temizlik-2026-12",
+      "tag": "Artun Temizlik",
+      "subtitle": "Hayırlı Günler Dileriz",
+      "offer": "Kampanya ile %20 kazan",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-17",
+      "targeting": {
+        "provincePlates": [
+          6
+        ]
+      },
+      "paperColors": {
+        "bgHex": "#BD0FAE",
+        "fgHex": "#FAF5EA"
+      },
+      "darkColors": {
+        "bgHex": "#C81E89",
+        "fgHex": "#ECF6F8"
+      },
+      "linkUrl": "https://artuntemizlik.com"
     }
   ]
 }
