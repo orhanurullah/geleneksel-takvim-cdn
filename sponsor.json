@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.5",
+  "version": "2026.12.6",
   "defaultCardboard": {
     "tag": "ORTIM.DEV",
     "title": "GELENEKSEL TAKVİM",
@@ -32,7 +32,6 @@
       "id": "artun-temizlik-2026-12",
       "tag": "Artun Temizlik",
       "subtitle": "Hayırlı Günler Dileriz",
-      "offer": "Kampanya ile %20 kazan",
       "startDate": "2026-12-16",
       "endDate": "2026-12-17",
       "targeting": {
