@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.6",
+  "version": "2026.12.7",
   "defaultCardboard": {
     "tag": "ORTIM.DEV",
     "title": "GELENEKSEL TAKVİM",
@@ -33,7 +33,7 @@
       "tag": "Artun Temizlik",
       "subtitle": "Hayırlı Günler Dileriz",
       "startDate": "2026-12-16",
-      "endDate": "2026-12-17",
+      "endDate": "2026-12-16",
       "targeting": {
         "provincePlates": [
           6
