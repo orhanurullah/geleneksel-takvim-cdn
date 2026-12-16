@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.7",
+  "version": "2026.12.9",
   "defaultCardboard": {
     "tag": "ORTIM.DEV",
     "title": "GELENEKSEL TAKVİM",
@@ -35,8 +35,9 @@
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "targeting": {
-        "provincePlates": [
-          6
+        "districtIds": [
+          "tr-34-bakirkoy",
+          "tr-06-yenimahalle"
         ]
       },
       "paperColors": {
