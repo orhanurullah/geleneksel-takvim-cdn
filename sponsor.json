@@ -1,54 +1,10 @@
 {
-  "version": "2026.12.9",
+  "version": "2026.12.10",
   "defaultCardboard": {
     "tag": "ORTIM.DEV",
     "title": "GELENEKSEL TAKVİM",
     "subtitle": "Kültür, Edebiyat ve Vakit Rehberi",
     "linkUrl": "https://ortim.dev"
   },
-  "campaigns": [
-    {
-      "id": "ornek-bolgesel-ankara",
-      "tag": "ÖRNEK FİRMA",
-      "subtitle": "Ankara'ya özel bölgesel sponsor örneği",
-      "startDate": "2026-01-01",
-      "endDate": "2026-01-31",
-      "targeting": {
-        "provincePlates": [
-          6
-        ]
-      },
-      "paperColors": {
-        "bgHex": "#5B2A86",
-        "fgHex": "#FFFFFF"
-      },
-      "darkColors": {
-        "bgHex": "#4A2270",
-        "fgHex": "#FFFFFF"
-      },
-      "linkUrl": "https://example.com/ankara"
-    },
-    {
-      "id": "artun-temizlik-2026-12",
-      "tag": "Artun Temizlik",
-      "subtitle": "Hayırlı Günler Dileriz",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-16",
-      "targeting": {
-        "districtIds": [
-          "tr-34-bakirkoy",
-          "tr-06-yenimahalle"
-        ]
-      },
-      "paperColors": {
-        "bgHex": "#BD0FAE",
-        "fgHex": "#FAF5EA"
-      },
-      "darkColors": {
-        "bgHex": "#C81E89",
-        "fgHex": "#ECF6F8"
-      },
-      "linkUrl": "https://artuntemizlik.com"
-    }
-  ]
+  "campaigns": []
 }
