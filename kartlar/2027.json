@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "days": {
+    "2027-01-01": {
+      "id": "mali-yil",
+      "konu": "tarih",
+      "kanca": "Osmanlı'da mali yıl 1 Ocak'ta başlardı. Doğru mu?",
+      "not": "Osmanlı'da malî yıl Rumî takvime göre 1 Mart'ta açılırdı. Cumhuriyet'te bu tarih birkaç kez değişti; 1949'daki değişiklikle yeniden mart oldu ve 1982'ye kadar böyle kaldı. 1983'ten beri bütçe yılı ocakta başlıyor.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Takvim” maddesi; 1050 sayılı Muhasebei Umumiye Kanunu ve değişiklikleri",
+      "tur": "dogru-yanlis",
+      "dogru": false
+    },
+    "2027-01-02": {
+      "id": "nar",
+      "konu": "gelenek",
+      "kanca": "Çarşıdan aldım bir tane, eve geldim bin tane. Nedir?",
+      "not": "Tanelerinin çokluğu yüzünden nar, Anadolu’da bereketin simgesidir. Kimi yörelerde yeni eve girerken ya da yeni yılda, evin bereketi bol olsun diye kapı önünde nar kırılır.",
+      "kaynak": "Anonim halk bilmecesi",
+      "tur": "bilmece",
+      "cevap": "Nar"
+    },
+    "2027-01-03": {
+      "id": "eski-aylar",
+      "konu": "edebiyat",
+      "kanca": "“Yeni ay doğunca eskisini ne yaparlar?” Hoca’nın cevabı hazır.",
+      "not": "Hoca’nın cevabı gökteki bir gerçeğe dayanır: Ay her ay incelip kaybolur, sonra hilal olarak yeniden görünür. Hicrî takvimde ay başı bu yeni hilaldir.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası",
+      "tur": "fikra",
+      "cevap": "“Kırpıp kırpıp yıldız yaparlar!”"
+    },
+    "2027-01-04": {
+      "id": "kandil-adi",
+      "konu": "gelenek",
+      "kanca": "Kandil gecelerine neden “kandil” denir?",
+      "not": "II. Selim döneminde (1566–1574) bu gecelerde camiler aydınlatılır, minarelerde kandiller yakılırdı. Gecelerin adı da bu ışıktan kaldı. Elektrikten önce karanlık bir şehirde minarelerin ışığı, herkese “bu gece başka” derdi.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Kandil” maddesi",
+      "tur": "merak",
+      "cevap": "Minarelerde kandil yakıldığı için."
+    },
+    "2027-01-05": {
+      "id": "kahve-hatiri",
+      "konu": "gelenek",
+      "kanca": "Bir fincan kahvenin kırk yıl hatırı var. Sizde kimin hatırı var?",
+      "not": "Atasözü küçük bir ikramın bile unutulmaması gerektiğini söyler. “Hatır” hem gönül hem de anma demektir: hatırlanan kişi gönülde yer tutar. Bugün o kişiyi aramak için iyi bir gün.",
+      "kaynak": "TDK Atasözleri ve Deyimler Sözlüğü",
+      "tur": "soru"
+    },
+    "2027-01-06": {
+      "id": "carsamba",
+      "konu": "dil",
+      "kanca": "“Çarşamba”nın içinde bir sayı saklı. Doğru mu?",
+      "not": "Kelime Farsça “çehâr” (dört) ile “şenbe”den gelir: haftanın dördüncü günü. “Perşembe”nin içinde de “penç”, yani beş vardır. Pençe de aynı beşten, beş parmaktan gelir.",
+      "kaynak": "TDK Güncel Türkçe Sözlük",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-01-07": {
+      "id": "lale",
+      "konu": "tarih",
+      "kanca": "Lalenin anavatanı Hollanda'dır. Doğru mu?",
+      "not": "Yabani lalenin ana yurdunun Orta Asya olduğu düşünülür. 16. yüzyılda Osmanlı bahçelerinden Avrupa'ya soğanı gitti; Hollandalılar onu sonradan üretip ünlendirdi.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Lâle” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": false
+    },
+    "2027-01-08": {
+      "id": "zemheri",
+      "konu": "doga",
+      "kanca": "Büyüklerin “zemheri soğuğu” dediği “zemheri” ne demek?",
+      "not": "Arapça “zemherîr”den gelir. Halk takviminde kışın en sert günlerinin, aralık sonundan ocak sonuna süren kırk günün adıdır. Bugün takvimde “Zemheri Fırtınası” yazar.",
+      "kaynak": "TDK Güncel Türkçe Sözlük",
+      "tur": "merak",
+      "cevap": "Şiddetli soğuk."
+    },
+    "2027-01-09": {
+      "id": "limon",
+      "konu": "dil",
+      "kanca": "Bir küçücük fıçıcık, içi dolu turşucuk. Nedir?",
+      "not": "“Turşu” kelimesi Farsçadan gelir; kökündeki “turş” “ekşi” demektir. Bilmecedeki “turşucuk” da limonun ekşi suyunu anlatır. Turşu ile limon, aynı ekşiliğin iki komşusudur.",
+      "kaynak": "Anonim halk bilmecesi; Nişanyan Sözlük, “turşu” maddesi",
+      "tur": "bilmece",
+      "cevap": "Limon"
+    },
+    "2027-01-10": {
+      "id": "duduk",
+      "konu": "edebiyat",
+      "kanca": "“Parayı veren düdüğü çalar” sözünü Hoca kime söylemiş?",
+      "not": "Fıkranın son cümlesi zamanla atasözü oldu. Türkçede bir fıkradan kopup kendi başına yaşayan pek çok söz vardır; “ye kürküm ye” de bunlardandır.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası; TDK Atasözleri ve Deyimler Sözlüğü",
+      "tur": "fikra",
+      "cevap": "Pazara giderken çocuklar düdük ısmarlar, yalnız biri para verir. Akşam Hoca tek düdükle döner ve onu parayı verene uzatır: “Parayı veren düdüğü çalar!”"
+    },
+    "2027-01-11": {
+      "id": "ertesi",
+      "konu": "dil",
+      "kanca": "Pazartesi ile cumartesinin adında aynı kelime saklı. Hangisi?",
+      "not": "Pazartesi “pazar ertesi”, cumartesi “cuma ertesi” demektir. Söylenirken kaynaşıp tek kelime olmuşlardır. Yani haftanın iki günü adını bir önceki günden alır.",
+      "kaynak": "Nişanyan Sözlük, “cumartesi” maddesi",
+      "tur": "merak",
+      "cevap": "“Ertesi”."
+    },
+    "2027-01-12": {
+      "id": "kahvehane",
+      "konu": "tarih",
+      "kanca": "İstanbul'un ilk kahvehaneleri 16. yüzyılda açıldı. Doğru mu?",
+      "not": "Tarihçi Peçevî, Halepli Hakem ile Şamlı Şems'in 1550'lerde Tahtakale'de birer kahvehane açtığını yazar. Kısa sürede okuyanların, şairlerin ve satranç oynayanların buluşma yeri oldular.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Kahvehane” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-01-13": {
+      "id": "yol",
+      "konu": "tarih",
+      "kanca": "Şehirden şehire gider, yerinden hiç kıpırdamaz. Nedir?",
+      "not": "Anadolu Selçukluları ticaret yolları boyunca, yaklaşık bir günlük yürüyüş aralıklarıyla kervansaraylar yaptı. Akşam olunca kervan surların içine girer, yolcu da hayvanı da güvende dinlenirdi.",
+      "kaynak": "Anonim halk bilmecesi; TDV İslâm Ansiklopedisi, “Kervansaray” maddesi",
+      "tur": "bilmece",
+      "cevap": "Yol"
+    },
+    "2027-01-14": {
+      "id": "tanri-misafiri",
+      "konu": "gelenek",
+      "kanca": "Kapınızı habersiz kim çalsa en çok sevinirsiniz?",
+      "not": "Anadolu’da habersiz gelene “Tanrı misafiri” denir; kim olduğu sorulmadan buyur edilir. Birçok köyde yabancıyı ağırlamak için “köy odası” bulunurdu.",
+      "kaynak": "TDK Güncel Türkçe Sözlük",
+      "tur": "soru"
+    },
+    "2027-01-15": {
+      "id": "eli-kulaginda",
+      "konu": "dil",
+      "kanca": "“Eli kulağında” sözündeki el kimin eli?",
+      "not": "Müezzin ezana başlarken elini kulağına götürür. Onu öyle gören, ezanın hemen okunacağını anlardı. Deyim bugün “olması çok yakın” demektir.",
+      "kaynak": "İskender Pala, İki Dirhem Bir Çekirdek",
+      "tur": "merak",
+      "cevap": "Ezan okumaya hazırlanan müezzinin."
+    },
+    "2027-01-16": {
+      "id": "kutuphane",
+      "konu": "dil",
+      "kanca": "“Kütüphane” iki ayrı dilden kelimeyle kurulmuştur. Doğru mu?",
+      "not": "“Kütüb” Arapça “kitaplar”, “hâne” Farsça “ev” demektir: kitaplar evi. Aynı “hane”, hastane, postane ve pastanede de yaşar.",
+      "kaynak": "TDK Güncel Türkçe Sözlük",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-01-17": {
+      "id": "kazan",
+      "konu": "edebiyat",
+      "kanca": "Kazanın doğurduğuna inanan komşu, sonra neye inanmamış?",
+      "not": "Fıkra, işine gelince inanıp işine gelmeyince itiraz edeni anlatır. Bugün de “kazan doğurdu” demek, bu tatlı sitemi hatırlatmaya yeter.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası",
+      "tur": "fikra",
+      "cevap": "Hoca ödünç aldığı kazanı içinde küçük bir tencereyle verir: “Kazan doğurdu.” Komşu sevinir. İkinci sefer kazan gelmez: “Kazan öldü.” Komşu itiraz edince Hoca sorar: “Doğurduğuna inandın da öldüğüne niye inanmazsın?”"
+    },
+    "2027-01-18": {
+      "id": "gokkusagi",
+      "konu": "doga",
+      "kanca": "Gökte gördüm bir köprü, rengi var yedi türlü. Nedir?",
+      "not": "Türkçede gökkuşağının başka adları da vardır: Anadolu’nun birçok yerinde “ebemkuşağı”, sözlüklerde “alkım”. Yedi renk, güneş ışığının yağmur damlalarında kırılıp ayrışmasıyla görünür.",
+      "kaynak": "Anonim halk bilmecesi; TDK Güncel Türkçe Sözlük",
+      "tur": "bilmece",
+      "cevap": "Gökkuşağı"
+    },
+    "2027-01-19": {
+      "id": "eminonu",
+      "konu": "tarih",
+      "kanca": "İstanbul'daki Eminönü adını hangi “emin”den aldı?",
+      "not": "Osmanlı'da pek çok devlet işinin başındaki görevliye “emin” denirdi; limana gelen malların vergisine de gümrük emini bakardı. Dairesi bu kıyıdaydı, semt de “Eminönü” diye anıldı.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “İstanbul” maddesi",
+      "tur": "merak",
+      "cevap": "Gümrük emininden."
+    },
+    "2027-01-20": {
+      "id": "karagoz",
+      "konu": "gelenek",
+      "kanca": "Karagöz oyununda bütün tipleri tek kişi seslendirir. Doğru mu?",
+      "not": "Perdenin arkasındaki ustaya “hayalî” ya da “hayalbaz” denir. Tasvirleri oynatır, her tipin sesini ve şivesini kendisi yapar. Yardımcıları ise tasvirleri hazırlar, şarkılara eşlik eder, tef çalar.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Karagöz” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-01-21": {
+      "id": "ogut",
+      "konu": "edebiyat",
+      "kanca": "Aklınızda kalan en kısa öğüdü size kim vermişti?",
+      "not": "Atasözleri de böyle kalır: yazarı unutulur, sözü yaşar. “Söz gümüşse sükût altındır” dört kelimeyle ne zaman susulacağını öğretir. Sizinkini de bugün birine söyleyin.",
+      "kaynak": "TDK Atasözleri ve Deyimler Sözlüğü",
+      "tur": "soru"
+    },
+    "2027-01-22": {
+      "id": "berat",
+      "konu": "dil",
+      "kanca": "Berat Kandili’nin adındaki “berat” ne demek?",
+      "not": "Arapça “berâet” kelimesinden gelir. Mahkemede suçsuz bulunan için kullandığımız “beraat etti” sözü de aynı kelimedir. Bu geceye, bağışlanma umuduyla bu ad verilmiştir.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Berat Gecesi” maddesi",
+      "tur": "merak",
+      "cevap": "Borçtan, suçtan ya da sorumluluktan kurtulmak."
+    },
+    "2027-01-23": {
+      "id": "kanunusani",
+      "konu": "tarih",
+      "kanca": "Ocak ayının adı eskiden “kânunusani” idi. Doğru mu?",
+      "not": "“İkinci kânun” demekti; aralık ise “kânunuevvel”, yani birinci kânundu. 1945’te çıkan bir kanunla teşrinler ve kânunlar yerlerini ekim, kasım, aralık ve ocağa bıraktı.",
+      "kaynak": "4696 sayılı Kanun (1945)",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-01-24": {
+      "id": "ters-binmek",
+      "konu": "edebiyat",
+      "kanca": "Nasreddin Hoca eşeğine neden ters binmiş?",
+      "not": "Tuhaf görünen davranışın altında bir incelik vardır: konuştuğun insana sırtını dönmemek. Hoca’nın resim ve heykellerde sık sık ters binmiş gösterilmesi de bu sahneyi akla getirir.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası",
+      "tur": "fikra",
+      "cevap": "Ardından gelen öğrencilerine demiş ki: “Düz binsem arkamı size dönerim, siz öne geçseniz arkanızı bana dönersiniz. Böylesi en iyisi, yüz yüze gidiyoruz!”"
+    },
+    "2027-01-25": {
+      "id": "sabun",
+      "konu": "gelenek",
+      "kanca": "Bilmece bildirmece, el üstünde kaydırmaca. Nedir?",
+      "not": "Eski hamamlarda erkekleri keseleyip sabunlayana “tellak”, kadınları yıkayana “natır” denirdi. Hamam yalnız yıkanma yeri değildi: gelin hamamı, kırk hamamı gibi kutlamalar da orada yapılırdı.",
+      "kaynak": "Anonim halk bilmecesi; TDK Güncel Türkçe Sözlük",
+      "tur": "bilmece",
+      "cevap": "Sabun"
+    },
+    "2027-01-26": {
+      "id": "menzil",
+      "konu": "tarih",
+      "kanca": "Osmanlı ulakları yorulan atlarını nerede değiştirirdi?",
+      "not": "Ana yollar üzerinde belirli aralıklarla “menzil” denen duraklar vardı. Ulak burada dinlenmiş ata biner, haber durmadan yol alırdı. “Menzil” bugün de varılacak yer ve atış uzaklığı anlamında yaşar.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Menzil” maddesi",
+      "tur": "merak",
+      "cevap": "Menzilhanede."
+    },
+    "2027-01-27": {
+      "id": "kahve-unesco",
+      "konu": "gelenek",
+      "kanca": "Türk kahvesi UNESCO’nun kültürel miras listesindedir. Doğru mu?",
+      "not": "“Türk Kahvesi ve Geleneği” listeye 2013’te girdi. Listeye alınan yalnız içecek değil, pişirme biçimi, ikramı ve etrafındaki sohbettir.",
+      "kaynak": "UNESCO, İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi (2013)",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-01-28": {
+      "id": "yogurt",
+      "konu": "dil",
+      "kanca": "“Yoğurt” kelimesi dünya dillerine Türkçeden yayıldı. Doğru mu?",
+      "not": "İngilizcedeki “yogurt”, Fransızcadaki “yaourt” Türkçeden geçmiştir. Kelime “yoğurmak” ve “yoğun” ile akrabadır: koyulaşmış süt. 11. yüzyılda Kâşgarlı Mahmud’un sözlüğünde de vardır.",
+      "kaynak": "Dîvânu Lugāti’t-Türk; TDK Güncel Türkçe Sözlük",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-01-29": {
+      "id": "mangala",
+      "konu": "gelenek",
+      "kanca": "Çocukluğunuzun hangi oyununu bugün yeniden oynardınız?",
+      "not": "Yere açılan küçük çukurlar ve taşlarla oynanan mangala, 2020’de UNESCO’nun kültürel miras listesine girdi. Anadolu’da “göçürme” gibi adlarla da bilinir. Bugün bir çocuğa eski bir oyun öğretin.",
+      "kaynak": "UNESCO, İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi (2020)",
+      "tur": "soru"
+    },
+    "2027-01-30": {
+      "id": "erbain",
+      "konu": "doga",
+      "kanca": "Kışın en sert günlerine neden “erbain” denir?",
+      "not": "“Erbaîn” Arapça “kırk” demektir. 22 Aralık’ta başlar, 30 Ocak’ta, yani bugün biter. Yarın sıra “hamsin”de. O da bir sayı; hangisi olduğunu yarınki kartta görürsünüz.",
+      "kaynak": "TDK Güncel Türkçe Sözlük",
+      "tur": "merak",
+      "cevap": "Kırk gün sürdüğü için."
+    },
+    "2027-01-31": {
+      "id": "hamsin",
+      "konu": "doga",
+      "kanca": "Bugün başlayan “hamsin” adını hamsi balığından alır. Doğru mu?",
+      "not": "“Hamsîn” Arapça “elli” demektir. Erbainin kırk gününden sonra gelen elli günü anlatır ve nevruza kadar sürer. Halk hesabıyla kış, erbain ile hamsinin toplamı doksan gündür.",
+      "kaynak": "TDK Güncel Türkçe Sözlük",
+      "tur": "dogru-yanlis",
+      "dogru": false
+    },
+    "2027-02-01": {
+      "id": "kurk",
+      "konu": "edebiyat",
+      "kanca": "Nasreddin Hoca sofrada yemeği neden kürküne buyur etmiş?",
+      "not": "“Ye kürküm ye” bugün de insana değil, kılığına gösterilen saygı için söylenir. Hoca’nın kürke ikram ettiği çorba, sofradakilere söylenmemiş bir sitemdir.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası; TDK Atasözleri ve Deyimler Sözlüğü",
+      "tur": "fikra",
+      "cevap": "Eski elbiseyle gittiği ziyafette kimse yüzüne bakmaz. Kürkünü giyip dönünce baş köşeye oturturlar. Hoca kürkün ucunu çorbaya uzatır: “Ye kürküm ye, bu itibar sana!”"
+    },
+    "2027-02-02": {
+      "id": "dil",
+      "konu": "dil",
+      "kanca": "Altı mermer, üstü mermer; içinde bir gelin oynar. Nedir?",
+      "not": "Mermer dişler, gelin dildir. Türkçede “dil” hem ağzımızdaki organ hem konuştuğumuz lisandır. Atasözü ikisini birleştirir: “Tatlı dil yılanı deliğinden çıkarır.”",
+      "kaynak": "Anonim halk bilmecesi; TDK Atasözleri ve Deyimler Sözlüğü",
+      "tur": "bilmece",
+      "cevap": "Dil"
+    },
+    "2027-02-03": {
+      "id": "satranc",
+      "konu": "tarih",
+      "kanca": "Satrancın anavatanı Hindistan'dır. Doğru mu?",
+      "not": "Sanskritçe adı “çaturanga”, yani “dört kol”du; Hint ordusunun dört sınıfını anlatırdı. İran'a, oradan İslâm dünyasına ve Avrupa'ya geçti. “Şah” Farsça hükümdar demektir.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Satranç” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-02-04": {
+      "id": "sahaf",
+      "konu": "dil",
+      "kanca": "Eski kitap satana neden “sahaf” denir?",
+      "not": "“Mushaf” kelimesi de aynı köktendir. İstanbul’da Beyazıt ile Kapalıçarşı arasındaki Sahaflar Çarşısı bu adı bugün de taşır.",
+      "kaynak": "TDK Güncel Türkçe Sözlük; TDV İslâm Ansiklopedisi, “Sahaf” maddesi",
+      "tur": "merak",
+      "cevap": "Arapça “sahhâf”tan; “sahîfe”, yani sayfa ile aynı köktendir."
+    },
+    "2027-02-05": {
+      "id": "ebru",
+      "konu": "gelenek",
+      "kanca": "Ebru yaparken boya kâğıda değil, önce suya serpilir. Doğru mu?",
+      "not": "Boya, kitre gibi maddelerle koyulaştırılmış suyun üstünde yüzer; desen orada kurulur, sonra kâğıda alınır. Her ebru tektir, aynısı bir daha yapılamaz. 2014’te UNESCO listesine girdi.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Ebru” maddesi; UNESCO (2014)",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-02-06": {
+      "id": "iftar-daveti",
+      "konu": "gelenek",
+      "kanca": "Bu Ramazan sofranıza kimi çağırmak isterdiniz?",
+      "not": "Osmanlı şehirlerinde “imaret” denen aşevleri yolcuya, öğrenciye ve yoksula her gün ücretsiz yemek verirdi. Paylaşılan sofra bir kurum hâline gelmişti. Ramazan’a iki gün var; davet için tam zamanı.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “İmaret” maddesi",
+      "tur": "soru"
+    },
+    "2027-02-07": {
+      "id": "gole-maya",
+      "konu": "edebiyat",
+      "kanca": "Göle yoğurt mayası çalan Hoca’ya “Tutmaz!” demişler. Ya cevabı?",
+      "not": "“Ya tutarsa” bugün olmayacak gibi görünen işe umutla kalkışmayı anlatır. Akşehir’de Hoca’nın anısına yapılan şenliklerde göle maya çalma da canlandırılır.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası",
+      "tur": "fikra",
+      "cevap": "“Biliyorum tutmaz… Ama ya tutarsa!”"
+    },
+    "2027-02-08": {
+      "id": "mahya",
+      "konu": "gelenek",
+      "kanca": "Minareler arasındaki ışıklı yazılara neden “mahya” denir?",
+      "not": "Mahyacılar iki minare arasına ip gerer, kandilleri dizip yazı ve resim yapardı. En çok ramazan ayında kurulduğu için bu adı aldığı kabul edilir. Bu akşam bir minareye bakın.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Mahya” maddesi",
+      "tur": "merak",
+      "cevap": "Farsça “mâh” (ay) kelimesinden: “aya özgü”."
+    },
+    "2027-02-09": {
+      "id": "dis-kirasi",
+      "konu": "gelenek",
+      "kanca": "Osmanlı konaklarında iftara gelen konuğa hediye verilirdi. Doğru mu?",
+      "not": "Buna “diş kirası” denirdi. Ev sahibi, “Bizim için zahmet edip dişinizi yordunuz” dercesine konuğuna para ya da küçük bir armağan sunardı. İkram eden, konuğa teşekkür ederdi.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Diş Kirası” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-02-10": {
+      "id": "saat",
+      "konu": "tarih",
+      "kanca": "Çın çın hamam, kubbesi tamam; bir gelin aldım, babası imam. Nedir?",
+      "not": "Büyük camilerin yanında “muvakkithane” bulunurdu. Buradaki “muvakkit” namaz vakitlerini hesaplar, halk da geçerken cep saatini oraya bakıp ayarlardı.",
+      "kaynak": "Anonim halk bilmecesi; TDV İslâm Ansiklopedisi, “Muvakkithane” maddesi",
+      "tur": "bilmece",
+      "cevap": "Saat"
+    },
+    "2027-02-11": {
+      "id": "gullac",
+      "konu": "dil",
+      "kanca": "“Güllaç” adı “güllü aş”tan gelir. Doğru mu?",
+      "not": "Öyle anlatılır ama sözlükler adı Farsça “gulâc”a bağlar; kelime Türkçede 15. yüzyıldan beri görülür. İnce nişasta yaprakları sütle ıslatılır, gül suyuyla kokulandırılır. Bugün ramazan sofrasıyla özdeştir.",
+      "kaynak": "Nişanyan Sözlük, “güllaç” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": false
+    },
+    "2027-02-12": {
+      "id": "ramazan-mevsim",
+      "konu": "doga",
+      "kanca": "Ramazan her yıl aynı mevsime denk gelir. Doğru mu?",
+      "not": "Hicrî yıl, güneş yılından yaklaşık 11 gün kısadır. Bu yüzden ramazan her yıl öne kayar ve yaklaşık 33 yılda bütün mevsimleri dolaşır. Bugünün çocukları yaz ramazanlarını da görecek.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Takvim” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": false
+    },
+    "2027-02-13": {
+      "id": "sadaka-tasi",
+      "konu": "gelenek",
+      "kanca": "Kimse bilmeden birine iyilik yapacak olsanız, kime yapardınız?",
+      "not": "Osmanlı’da cami avlularında ve sokaklarda “sadaka taşı” bulunurdu. Veren, taşın oyuğuna para bırakır; ihtiyacı olan gelip gerektiği kadar alırdı. Kimse kimseyi görmez, kimse utanmazdı.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Sadaka” maddesi",
+      "tur": "soru"
+    },
+    "2027-02-14": {
+      "id": "dunyanin-ortasi",
+      "konu": "edebiyat",
+      "kanca": "Hoca’ya sormuşlar: “Dünyanın ortası neresidir?” Ne demiş?",
+      "not": "Hoca’nın cevabı şaka gibi durur ama yanlış da değildir: yuvarlak bir yüzeyin ortası yoktur, her nokta orta sayılabilir. Fıkra aynı zamanda cevabı olmayan soruya verilen zarif bir karşılıktır.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası",
+      "tur": "fikra",
+      "cevap": "“Eşeğimin sağ ön ayağını bastığı yer. İnanmayan ölçsün!”"
+    },
+    "2027-02-15": {
+      "id": "ramazan-manisi",
+      "konu": "edebiyat",
+      "kanca": "Ramazan davulcusu kapı kapı gezerken ne söylerdi?",
+      "not": "Davulcular sahurda ve bahşiş toplarken ramazan manileri okurdu. Mani çoğunlukla yedi heceli dört dizedir; birinci, ikinci ve dördüncü dize uyaklıdır. Asıl söz son iki dizede söylenir.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Mâni” maddesi",
+      "tur": "merak",
+      "cevap": "Mani."
+    },
+    "2027-02-16": {
+      "id": "gaz-lambasi",
+      "konu": "gelenek",
+      "kanca": "Bir kuyu, içinde suyu; suda yılan, yılanın ağzında mercan. Nedir?",
+      "not": "Kuyu lambanın haznesi, su gaz yağı, yılan fitil, mercan alevdir. Elektrikten önce akşamlar bu lambanın çevresinde geçerdi; bilmece ve masal da en çok o saatlerde söylenirdi.",
+      "kaynak": "Anonim halk bilmecesi",
+      "tur": "bilmece",
+      "cevap": "Gaz lambası"
+    },
+    "2027-02-17": {
+      "id": "hurma",
+      "konu": "doga",
+      "kanca": "Hurma ağacının erkeği ve dişisi ayrı ayrıdır. Doğru mu?",
+      "not": "Meyveyi yalnız dişi ağaç verir. Çiftçiler yüzyıllardır erkek ağacın çiçek tozunu dişi çiçeklere elle taşıyarak ürünü artırır. İftar sofrasındaki hurmanın arkasında bu eski ustalık vardır.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Hurma” maddesi ve “İlkāh” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-02-18": {
+      "id": "puf-noktasi",
+      "konu": "dil",
+      "kanca": "“Püf noktası” sözü için hangi öykü anlatılır?",
+      "not": "Halk anlatısına göre bir çırak ustasından erken ayrılır, testileri hep çatlar. Usta sırrını gösterir: çamurdaki hava kabarcıklarına “püf” diye üflemek. Öykünün gerçekten deyimin kaynağı olup olmadığı bilinmez; anlamı ise açıktır: işin ince ve önemli yanı.",
+      "kaynak": "Halk anlatısı; anlamı için TDK Güncel Türkçe Sözlük",
+      "tur": "merak",
+      "cevap": "Çömlekçinin “püf” diye üflemesi."
+    },
+    "2027-02-19": {
+      "id": "leylek",
+      "konu": "tarih",
+      "kanca": "Bursa'da yaralı leyleklere bakması için bakıcı tutulurdu. Doğru mu?",
+      "not": "Ahmet Haşim anlatır: Haffaflar Çarşısı'nda kanadı ya da bacağı kırık leylekler halkın sadakasıyla beslenir, esnaf onlara aylıkla bir bakıcı tutardı. “Gurabâhâne-i Laklakan”, yani “garip leylekler evi” adını ise kuşlardan birkaçını bahçesine alan bir Fransız konsolosu vermişti.",
+      "kaynak": "Ahmet Haşim, Gurabâhâne-i Laklakan",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-02-20": {
+      "id": "cemre",
+      "konu": "doga",
+      "kanca": "Bugün havaya düşen “cemre” ne demek?",
+      "not": "Arapça bir kelimedir. Halk takviminde baharın ısısı bir kor gibi birer hafta arayla düşer: önce havaya, sonra suya, en son toprağa. Bugün ilki, 27 Şubat’ta ikincisi, 6 Mart’ta üçüncüsü.",
+      "kaynak": "TDK Güncel Türkçe Sözlük",
+      "tur": "merak",
+      "cevap": "Kor hâlindeki ateş."
+    },
+    "2027-02-21": {
+      "id": "kayip-yuzuk",
+      "konu": "edebiyat",
+      "kanca": "Hoca evde kaybettiği yüzüğü neden sokakta aramış?",
+      "not": "Gülüyoruz ama hepimiz yapıyoruz: çözümü olduğu yerde değil, aramanın kolay olduğu yerde ararız. Benzer bir öykü bugün bilimde “sokak lambası etkisi” adıyla anlatılır.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası",
+      "tur": "fikra",
+      "cevap": "“İçerisi karanlık, burası daha aydınlık!”"
+    },
+    "2027-02-22": {
+      "id": "mektup",
+      "konu": "edebiyat",
+      "kanca": "Bugün kime mektup yazsanız en çok şaşırır?",
+      "not": "Osmanlı’da mektup yazmanın kendi kuralları vardı; güzel yazılmış mektuplar “münşeat” denen kitaplarda toplanıp örnek diye okunurdu. Kısa bir mektup için bugün de geç değil.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Münşeat” maddesi",
+      "tur": "soru"
+    },
+    "2027-02-23": {
+      "id": "dis",
+      "konu": "gelenek",
+      "kanca": "Biz biz idik, otuz iki kız idik; ezildik büzüldük, duvara dizildik. Nedir?",
+      "not": "Diş fırçasından çok önce insanlar “misvak” kullanırdı: ucu lif lif açılan bir çubuk. Çoğunlukla erâk ağacının kök ve dallarından yapılır, bugün de satılır.",
+      "kaynak": "Anonim halk bilmecesi; TDV İslâm Ansiklopedisi, “Misvak” maddesi",
+      "tur": "bilmece",
+      "cevap": "Diş"
+    },
+    "2027-02-24": {
+      "id": "evliya-celebi",
+      "konu": "edebiyat",
+      "kanca": "Evliya Çelebi gezilerinin bir rüyayla başladığını anlatır. Doğru mu?",
+      "not": "Seyahatnâme'ye göre rüyasında Hz. Peygamber'den “şefaat” dileyecekken heyecandan “seyahat” der. Ardından kırk yılı aşkın süre gezer ve gördüklerini on ciltte toplar.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Evliya Çelebi” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-02-25": {
+      "id": "arasta",
+      "konu": "tarih",
+      "kanca": "Eski çarşılardaki “arasta” ne demek?",
+      "not": "Dükkânlar bir yolun iki yanında karşılıklı dururdu; çoğu bir caminin vakfıydı, kirası onun giderlerini karşılardı. Edirne’de Selimiye’nin, İstanbul’da Sultanahmet’in arastası bugün de ayaktadır.",
+      "kaynak": "TDV İslâm Ansiklopedisi, “Arasta” maddesi",
+      "tur": "merak",
+      "cevap": "Aynı işi yapan esnafın sıra sıra dizildiği çarşı."
+    },
+    "2027-02-26": {
+      "id": "kitap-mektup",
+      "konu": "dil",
+      "kanca": "“Kitap” ile “mektup” aynı kökten gelir. Doğru mu?",
+      "not": "İkisi de Arapça “yazmak” anlamındaki k-t-b kökündendir. Kitap “yazılan”, mektup “yazılmış”, kâtip “yazan”, mektep “yazı öğrenilen yer” demektir.",
+      "kaynak": "Nişanyan Sözlük, “mektup” maddesi",
+      "tur": "dogru-yanlis",
+      "dogru": true
+    },
+    "2027-02-27": {
+      "id": "ikinci-cemre",
+      "konu": "doga",
+      "kanca": "İkinci cemre bugün suya düşüyor. Size baharı ilk ne haber verir?",
+      "not": "Kimi için badem çiçeği, kimi için leylek. Takvimsiz zamanlarda insanlar mevsimi doğadan okurdu; cemre, kırlangıç fırtınası, leylek kışı gibi adlar bu dikkatten kaldı.",
+      "kaynak": "TDK Güncel Türkçe Sözlük",
+      "tur": "soru"
+    },
+    "2027-02-28": {
+      "id": "damdan-dusen",
+      "konu": "edebiyat",
+      "kanca": "Damdan düşen Hoca, başına toplanan komşularına ne sormuş?",
+      "not": "Bir derdi en iyi, onu yaşamış olan anlar. Bu yüzden bugün de aynı sıkıntıyı çekmiş kişiye “damdan düşen” denir. Birine “seni anlıyorum” demeden önce iyi bir ölçü.",
+      "kaynak": "Anonim Nasreddin Hoca fıkrası",
+      "tur": "fikra",
+      "cevap": "“İçinizde damdan düşen var mı? Hâlimden ancak o anlar!”"
+    },
+    "2027-03-01": {
+      "id": "mart-adi",
+      "konu": "dil",
+      "kanca": "Mart ayının adı kimden gelir?",
+      "not": "Eski Roma takviminde yıl bu ayla başlardı; kış biter, ordu sefere çıkardı. Osmanlı’da da hesap yılı 1 Mart’ta açılırdı. Bizde ayın ünü başka: “Mart kapıdan baktırır, kazma kürek yaktırır.”",
+      "kaynak": "Nişanyan Sözlük, “mart” maddesi; TDK Güncel Türkçe Sözlük",
+      "tur": "merak",
+      "cevap": "Roma mitolojisindeki savaş tanrısı Mars’tan."
+    }
+  }
+}

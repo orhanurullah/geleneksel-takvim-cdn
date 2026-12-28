@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:22:58.883Z",
+  "updatedAt": "2026-12-28T17:32:22.288Z",
   "calendarYears": [
     2026,
     2027
   ],
   "contentMonths": [],
   "officialPrayerYears": [
+    2027
+  ],
+  "cardYears": [
     2027
   ]
 }
