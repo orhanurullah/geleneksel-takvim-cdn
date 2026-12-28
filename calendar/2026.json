@@ -204,6 +204,12 @@
       "isHolidayAccent": true
     },
     {
+      "date": "2026-10-28",
+      "title": "Cumhuriyet Bayramı Arifesi (13.00’ten sonra tatil)",
+      "kind": "arefe",
+      "isHolidayAccent": false
+    },
+    {
       "date": "2026-10-29",
       "title": "Cumhuriyet Bayramı",
       "kind": "official_holiday",
