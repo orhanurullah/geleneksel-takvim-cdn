@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "yearMonth": "2026-12",
+  "version": "0.1.0",
+  "days": {
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "quote": {
+        "text": "Yıllardır süregelen ölümlerimizi umursamıyor musunuz yoksa her gün duyduğunuz ölümlerimize artık alıştınız mı?",
+        "author": "Anonim",
+        "work": "Gazze Soykırımı Üzerine",
+        "source": "Gazzeli Bir Doktor"
+      },
+      "items": [
+        {
+          "category": "siir",
+          "title": "Çanakkale Şehitlerine",
+          "scope": "turkiye",
+          "text": "Ey bu topraklar için toprağa düşmüş asker,\nGökten ecdad inerek öpse o pak alnı değer,\nNe büyüksün ki kanın kurtarıyor tevhidi,\n'Bedrin Arslanları' ancak bu kadar şanlı idi!",
+          "source": "Makber",
+          "author": "Mehmet Âkif Ersoy"
+        }
+      ]
+    }
+  }
+}
