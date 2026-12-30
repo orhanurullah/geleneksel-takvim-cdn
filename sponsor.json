@@ -1,10 +1,27 @@
 {
-  "version": "2026.12.10",
+  "version": "2026.12.11",
   "defaultCardboard": {
     "tag": "ORTIM.DEV",
     "title": "GELENEKSEL TAKVİM",
     "subtitle": "Kültür, Edebiyat ve Vakit Rehberi",
     "linkUrl": "https://ortim.dev"
   },
-  "campaigns": []
+  "campaigns": [
+    {
+      "id": "ortim-teknoloji-2026-12",
+      "tag": "ORTİM TEKNOLOJİ",
+      "subtitle": "Gelenekleri Teknoloji İle Buluşturuyoruz!",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-28",
+      "paperColors": {
+        "bgHex": "#7BD0E5",
+        "fgHex": "#261212"
+      },
+      "darkColors": {
+        "bgHex": "#0E135D",
+        "fgHex": "#ECF6F8"
+      },
+      "linkUrl": "https://www.ortim.dev/about"
+    }
+  ]
 }
